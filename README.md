@@ -6,7 +6,7 @@ That agent, Night Desk, takes over when a pipe bursts at night. It answers the c
 
 Behind them is a platform we built ourselves. Teams of agents on different AI models split each job, check one another's work and share one memory of past decisions. They sign in to software on their own without ever seeing a password, and every morning the platform checks its own systems. Everything we build comes out of it, from an agent that answers a team's questions with live figures to one that signs students up for their courses the moment registration opens.
 
-Our property management agent reads every email and drafts the reply. It starts its first pilot in January 2027, and you can try the demo at [taschler.net/demo](https://taschler.net/demo).
+For property managers, our agents handle tenant requests and emergencies, track deadlines and draft insurance reports. You can try the demo at [taschler.net/demo](https://taschler.net/demo).
 
 I study at TU Wien, Austria's No. 1 university for computer science. Before Taschler Labs, the Austrian Armed Forces selected me for their cyber program. On their AI team, I built models that warn before critical IT systems fail.
 
